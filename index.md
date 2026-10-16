@@ -31,7 +31,10 @@ At the UB, I co-organise (together with <a href="https://www.jeffreybergfalk.com
       <h4 class="year">2026</h4>
       <div class="timeline-events">
          <div class="timeline-item">
-          <p> <i>Set-theoretic Inevitability</i><br> joint work with <a href="https://cscambler.github.io/">Christopher Scambler</a><br>to appear in the Review of Symbolic Logic.</p>
+          <p> <i>Simultaneous sequential compactness</i><br> joint work with Sirio Resteghini<br>to appear in Quaestiones Mathematicae.</p>
+      </div>
+         <div class="timeline-item">
+          <p> <i>Set-theoretic inevitability</i><br> joint work with <a href="https://cscambler.github.io/">Christopher Scambler</a><br>to appear in the Review of Symbolic Logic.</p>
       </div>
       </div>
       </div>
@@ -62,9 +65,6 @@ At the UB, I co-organise (together with <a href="https://www.jeffreybergfalk.com
    <div class="timeline-year">    
       <h4 class="year">2025</h4>
       <div class="timeline-events">
-         <div class="timeline-item">
-          <p> <i><a href="https://arxiv.org/abs/2512.15593">Simultaneos Sequential Compactness</a></i><br> joint work with Sirio Resteghini.</p>
-        </div>
         <div class="timeline-item">
           <p> <i><a href="https://arxiv.org/abs/2507.19129">Higher Solovay Models</a></i> <br>joint work with <a href="https://it.wikipedia.org/wiki/Sebastiano_Thei">Sebastiano Thei</a>.</p>
         </div>
