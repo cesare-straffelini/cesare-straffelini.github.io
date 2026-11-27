@@ -15,16 +15,14 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
     S. Resteghini and C. Straffelini,
     <i><a href="https://doi.org/10.2989/16073606.2026.2759752">Simultaneous sequential compactness</a></i>,
     <a href="https://www.tandfonline.com/journals/tqma20">
-      Quaestiones Mathematicae
-    </a>
+      Quaestiones Mathematicae</a>
    published online first (2026).
   </li>
   <li>
     C. Straffelini and K. Zambanini,
     <i> <a href="https://doi.org/10.4064/fm250713-19-2">Minimal Banach-Tarski decompositions</a></i>,
     <a href="https://www.impan.pl/en/publishing-house/journals-and-series/fundamenta-mathematicae">
-      Fundamenta Mathematicae
-    </a>
+      Fundamenta Mathematicae</a>
     <b>273</b> No. 2, 177–198 (2026).
   </li>
 </ul>
