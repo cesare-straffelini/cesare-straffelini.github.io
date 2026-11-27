@@ -2,27 +2,39 @@
 layout: default
 ---
 
-I am a PhD student in Set Theory and Philosophy of Set Theory at the Universities of Trento and Barcelona, under the supervision of <a href="https://en.wikipedia.org/wiki/Joan_Bagaria">Joan Bagaria i Pigrau</a>. The topic of my PhD research is Generic Absoluteness: which sentences are preserved by generic extensions of the universe?
+I am a postdoctoral researcher at the <href="https://www.hf.uio.no/ifikk/english/">Department of Philosophy, Classics, History of Art and of Ideas</a> at the University of Oslo. My research lies at the intersection of set theory, logic, and the philosophy of mathematics, with a particular interest in the epistemology of the foundations of mathematics.
 
-Previously, I have obtained a Bachelor's degree and a Master's degree in Mathematics at the <a href="https://www.unitn.it/it">University of Trento</a>. My Bachelor's degree supervisor was professor <a href="https://webapps.unitn.it/du/it/Persona/PER0003680/Curriculum">Stefano Baratella</a>, while my Master's degree supervisor was professor <a href="https://en.wikipedia.org/wiki/Joan_Bagaria">Joan Bagaria i Pigrau</a>.
+Previously, I was a PhD student with a _cotutelle_ agreement between the Universities of Trento and Barcelona. I am scheduled to defend my PhD thesis on the 22nd of January, 2027. My supervisor is <a href="https://en.wikipedia.org/wiki/Joan_Bagaria">Joan Bagaria i Pigrau</a>, my co-supervisors are <a href="https://webapps.unitn.it/du/it/Persona/PER0003680/Curriculum">Stefano Baratella</a> and <a href="https://sites.google.com/view/andrea-marchese/home">Andrea Marchese</a>. The title of my PhD thesis is _The Importance of Being Absolute_, and explores the notions of absoluteness and relativity in mathematics, with a particular focus on set theory.
 
-Both theses were on the topic of the Axiom of Determinacy, with two different approaches: in my Bachelor's thesis I studied the consequences of AD on the reals, while in my Master's thesis I studied the proofs of consistency of AD from large cardinals.
-
-At the UB, I co-organise (together with <a href="https://www.jeffreybergfalk.com/home">Jeffrey Bergfalk</a>) the Marvelous Set Theory Reading Course, an informal reading course where we study set theory together. I also lend a hand when needed for teaching the courses in Basic Set Theory, Combinatorial Set Theory and Models of Set Theory.
+Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics from the <a href="https://www.unitn.it/it">University of Trento</a>. My Bachelor's degree supervisor was professor Stefano Baratella, while my Master's degree supervisor was professor Joan Bagaria i Pigrau. Both theses were on the topic of the Axiom of Determinacy, with two different approaches: in my Bachelor's thesis I studied the consequences of AD on the reals, while in my Master's thesis I studied the proofs of consistency of AD from large cardinals.
 
 <h3>Published Articles</h3>
 
-<div class="timeline">
-   <div class="timeline-year">
-      <h4 class="year">2026</h4>
-      <div class="timeline-events">
-          <div class="timeline-item">
-          <p> <i>Minimal Banach-Tarski decompositions</i> <br>joint work with <a href="https://webapps.unitn.it/du/it/Persona/PER0208829">Kilian Zambanini</a><br>
-          published in <a href="https://www.impan.pl/en/publishing-house/journals-and-series/fundamenta-mathematicae">Fundamenta Mathematicae</a>: https://doi.org/10.4064/fm250713-19-2.</p>
-        </div>
-       </div> 
-       </div>
-</div>
+<ul>
+    <li>
+    S. Resteghini and C. Straffelini,
+    <i>Simultaneous sequential compactness</i>,
+    <a href="https://www.tandfonline.com/journals/tqma20">
+      Quaestiones Mathematicae, published online first
+    </a>
+    (2026).
+    <a href="https://doi.org/10.2989/16073606.2026.2759752">
+      https://doi.org/10.2989/16073606.2026.2759752
+    </a>.
+  </li>
+  <li>
+    C. Straffelini and K. Zambanini,
+    <i>Minimal Banach-Tarski decompositions</i>,
+    <a href="https://www.impan.pl/en/publishing-house/journals-and-series/fundamenta-mathematicae">
+      Fundamenta Mathematicae
+    </a>
+    <b>273</b> No. 2, 177–198 (2026).
+    <a href="https://doi.org/10.4064/fm250713-19-2">
+      https://doi.org/10.4064/fm250713-19-2
+    </a>.
+  </li>
+</ul>
+
 
 <h3>Articles Accepted for Publication</h3>
 
@@ -30,9 +42,6 @@ At the UB, I co-organise (together with <a href="https://www.jeffreybergfalk.com
    <div class="timeline-year">
       <h4 class="year">2026</h4>
       <div class="timeline-events">
-         <div class="timeline-item">
-          <p> <i>Simultaneous sequential compactness</i><br> joint work with Sirio Resteghini<br>to appear in Quaestiones Mathematicae.</p>
-      </div>
          <div class="timeline-item">
           <p> <i>Set-theoretic inevitability</i><br> joint work with <a href="https://cscambler.github.io/">Christopher Scambler</a><br>to appear in the Review of Symbolic Logic.</p>
       </div>
