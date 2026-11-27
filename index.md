@@ -34,8 +34,11 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
     <li>
         C. Scambler and C. Straffelini, <i>Set-theoretic inevitability</i>, to appear in the Review of Symbolic Logic (2026+).
   </li>
+      <li>
+        C. Scambler and C. Straffelini, <i>Set-theoretic relativity</i>, to appear in the <b>Oxford Handbook of Philosophy of Set Theory</b> (2026+).
+  </li>
 <li>
-    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, to appear in the volume <b>Musica e Architettura 2</b>, published by Libreria Musicale Italiana (2026+).
+    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, to appear in the volume <b>Musica e Architettura 2</b>, published by LMI (2026+).
 </li></ul>
 
 <h3>Preprints</h3>
