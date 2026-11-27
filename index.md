@@ -58,6 +58,14 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
 <h3>Talks</h3>
 
 <div class="timeline">
+    <div class="timeline-year">
+      <h4 class="year">2026-12-02</h4>
+      <div class="timeline-events">
+        <div class="timeline-item">
+          <p> <i>Large Cardinals and Determinacy</i> <br> invited guest lecture at the Descriptive Set Theory course, University of Oxford.</p>
+        </div>      
+      </div>
+    </div>
       <div class="timeline-year">
        <h4 class="year">2026-09-15</h4>
       <div class="timeline-events">
@@ -103,6 +111,14 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
       <div class="timeline-events">
         <div class="timeline-item">
           <p> <i>Higher Solovay Models</i> <br> contributed talk at the <a href="https://www.colloquium.co/lc2025">Logic Colloquium 2025</a> in Wien.</p>
+        </div>      
+      </div>
+    </div>
+    <div class="timeline-year">
+      <h4 class="year">2023-10-23</h4>
+      <div class="timeline-events">
+        <div class="timeline-item">
+          <p> <i>Projective Absoluteness from Strong Cardinals</i> <br> invited talk at the <a href="https://www.dm.unipi.it/en/seminar/?id=653b52318f0af760bdc4276e">Pisa Logic Seminar</a> in Pisa.</p>
         </div>      
       </div>
     </div>
