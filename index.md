@@ -15,9 +15,9 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
     S. Resteghini and C. Straffelini,
     <i>Simultaneous sequential compactness</i>,
     <a href="https://www.tandfonline.com/journals/tqma20">
-      Quaestiones Mathematicae, published online first
-    </a>
-    (2026).
+      Quaestiones Mathematicae
+    </a>,
+   published online first (2026).
     <a href="https://doi.org/10.2989/16073606.2026.2759752">
       https://doi.org/10.2989/16073606.2026.2759752
     </a>.
