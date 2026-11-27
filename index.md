@@ -16,7 +16,7 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
     <i><a href="https://doi.org/10.2989/16073606.2026.2759752">Simultaneous sequential compactness</a></i>,
     <a href="https://www.tandfonline.com/journals/tqma20">
       Quaestiones Mathematicae
-    </a>,
+    </a>
    published online first (2026).
   </li>
   <li>
