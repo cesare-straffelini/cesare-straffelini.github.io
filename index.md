@@ -30,48 +30,27 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
 
 <h3>Articles Accepted for Publication</h3>
 
-<div class="timeline">
-   <div class="timeline-year">
-      <h4 class="year">2026</h4>
-      <div class="timeline-events">
-         <div class="timeline-item">
-          <p> <i>Set-theoretic inevitability</i><br> joint work with <a href="https://cscambler.github.io/">Christopher Scambler</a><br>to appear in the Review of Symbolic Logic.</p>
-      </div>
-      </div>
-      </div>
-   <div class="timeline-year">
-      <h4 class="year">2025</h4>
-      <div class="timeline-events">
-         <div class="timeline-item">
-             <p> Modernisme <i>realizzato: il</i> Palau de la Música Catalana<br>joint work with Roger Asensi i Arranz<br>to appear in the volume <i>Musica e Architettura 2</i>, published by LIM.</p>
-         </div>
-      </div>
-   </div>
-</div>
+<ul>
+    <li>
+        C. Scambler and C. Straffelini, <i>Set-theoretic inevitability</i>, to appear in the Review of Symbolic Logic (2026+).
+  </li>
+<li>
+    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, to appear in the volume <b>Musica e Architettura 2</b>, published by Libreria Musicale Italiana (2026+).
+</li></ul>
 
 <h3>Preprints</h3>
 
-<div class="timeline">
-   <div class="timeline-year">
-      <h4 class="year">2026</h4>
-      <div class="timeline-events">
-          <div class="timeline-item">
-          <p> <i>Terminal Absoluteness of Collapse Forcings</i><br> to become part of my PhD thesis.</p>
-          </div>
-          <div class="timeline-item">
-          <p> <i>Set-theoretic Relativity</i><br> joint work with <a href="https://cscambler.github.io/">Christopher Scambler</a>.</p>
-        </div> 
-      </div>
-       </div>
-   <div class="timeline-year">    
-      <h4 class="year">2025</h4>
-      <div class="timeline-events">
-        <div class="timeline-item">
-          <p> <i><a href="https://arxiv.org/abs/2507.19129">Higher Solovay Models</a></i> <br>joint work with <a href="https://it.wikipedia.org/wiki/Sebastiano_Thei">Sebastiano Thei</a>.</p>
-        </div>
-      </div>
-    </div>
-</div>
+<ul>
+<li>
+    C. Straffelini and C. Ternullo, <i>What is a large cardinal?</i> (2026+).
+</li>
+    <li>
+        C. Straffelini, <i>Terminal absoluteness of collapse forcings</i> (2026+).
+    </li>
+    <li>
+        C. Straffelini and S. Thei, <i>Higher Solovay models</i> (2026+).
+    </li>
+</ul>
 
 <h3>Talks</h3>
 
