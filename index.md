@@ -4,6 +4,8 @@ layout: default
 
 I am a postdoctoral researcher at the <a href="https://www.hf.uio.no/ifikk/english/">Department of Philosophy, Classics, History of Art and of Ideas</a> at the University of Oslo. My research lies at the intersection of set theory, logic, and the philosophy of mathematics, with a particular interest in the epistemology of the foundations of mathematics.
 
+From 2026 to 2029 I am a member of the <a href="https://www.ailalogica.it/organizzazione/consiglio-direttivo/">Consiglio Direttivo</a> (Executive Board) of AILA, Associazione Italiana di Logica e sue Applicazioni (Italian Association for Logic and its Applications).
+
 Previously, I was a PhD student with a _cotutelle_ agreement between the Universities of Trento and Barcelona. I am scheduled to defend my PhD thesis on the 22nd of January, 2027. My supervisor is <a href="https://en.wikipedia.org/wiki/Joan_Bagaria">Joan Bagaria i Pigrau</a>, my co-supervisors are <a href="https://webapps.unitn.it/du/it/Persona/PER0003680/Curriculum">Stefano Baratella</a> and <a href="https://sites.google.com/view/andrea-marchese/home">Andrea Marchese</a>. The title of my PhD thesis is _The Importance of Being Absolute_, and explores the notions of absoluteness and relativity in mathematics, with a particular focus on set theory.
 
 Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics from the <a href="https://www.unitn.it/it">University of Trento</a>. My Bachelor's degree supervisor was professor Stefano Baratella, while my Master's degree supervisor was professor Joan Bagaria i Pigrau. Both theses were on the topic of the Axiom of Determinacy, with two different approaches: in my Bachelor's thesis I studied the consequences of AD on the reals, while in my Master's thesis I studied the proofs of consistency of AD from large cardinals.
@@ -11,6 +13,9 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
 <h3>Published Articles</h3>
 
 <ul>
+    <li>
+    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, in the volume <a href="https://www.lim.it/it/opere-collettive/7137-musica-e-architettura-9788855434621.html">Musica e architettura. Il punto di vista degli architetti.</a>, published by LMI (2026).
+</li>
     <li>
     S. Resteghini and C. Straffelini,
     <i><a href="https://doi.org/10.2989/16073606.2026.2759752">Simultaneous sequential compactness</a></i>,
@@ -37,9 +42,7 @@ Previously, I obtained a Bachelor's degree and a Master's degree in Mathematics 
       <li>
         C. Scambler and C. Straffelini, <i>Set-theoretic relativity</i>, to appear in the <b>Oxford Handbook of Philosophy of Set Theory</b> (2026+).
   </li>
-<li>
-    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, to appear in the volume <b>Musica e Architettura 2</b>, published by LMI (2026+).
-</li></ul>
+</ul>
 
 <h3>Preprints</h3>
 
