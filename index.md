@@ -14,7 +14,7 @@ Even more previously, I obtained a Bachelor's degree and a Master's degree in Ma
 
 <ul>
     <li>
-    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, in the volume <a href="https://www.lim.it/it/opere-collettive/7137-musica-e-architettura-9788855434621.html">Musica e architettura. Il punto di vista degli architetti.</a>, published by Libreria Musicale Italiana (2026).
+    R. Asensi Arranz and C. Straffelini, <i>Modernisme realizzato: il Palau de la Música Catalana</i>, in the volume <a href="https://www.lim.it/it/opere-collettive/7137-musica-e-architettura-9788855434621.html">Musica e architettura. Il punto di vista degli architetti</a>, published by Libreria Musicale Italiana (2026).
 </li>
     <li>
     S. Resteghini and C. Straffelini,
