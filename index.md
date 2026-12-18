@@ -2,9 +2,7 @@
 layout: default
 ---
 
-I am a postdoctoral researcher at the <a href="https://www.hf.uio.no/ifikk/english/">Department of Philosophy, Classics, History of Art and of Ideas</a> at the University of Oslo. My research lies at the intersection of set theory, logic, and the philosophy of mathematics, with a particular interest in the epistemology of the foundations of mathematics.
-
-From 2026 to 2029 I am a member of the <a href="https://www.ailalogica.it/organizzazione/consiglio-direttivo/">Consiglio Direttivo</a> (Executive Board) of AILA, Associazione Italiana di Logica e sue Applicazioni (Italian Association for Logic and its Applications).
+I am a postdoctoral researcher at the <a href="https://www.hf.uio.no/ifikk/english/">Department of Philosophy, Classics, History of Art and of Ideas</a> at the University of Oslo. My research lies at the intersection of set theory, logic, and the philosophy of mathematics, with a particular interest in the epistemology of the foundations of mathematics. From 2026 to 2029 I will be a member of the <a href="https://www.ailalogica.it/organizzazione/consiglio-direttivo/">Consiglio Direttivo</a> (Executive Board) of AILA, Associazione Italiana di Logica e sue Applicazioni (Italian Association for Logic and its Applications).
 
 Previously, I was a PhD student with a _cotutelle_ agreement between the Universities of Trento and Barcelona. I am scheduled to defend my PhD thesis on the 22nd of January, 2027. My supervisor is <a href="https://en.wikipedia.org/wiki/Joan_Bagaria">Joan Bagaria i Pigrau</a>, my co-supervisors are <a href="https://webapps.unitn.it/du/it/Persona/PER0003680/Curriculum">Stefano Baratella</a> and <a href="https://sites.google.com/view/andrea-marchese/home">Andrea Marchese</a>. The title of my PhD thesis is _The Importance of Being Absolute_, and explores the notions of absoluteness and relativity in mathematics, with a particular focus on set theory.
 
